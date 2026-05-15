@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Fancify Shamcify</title>
+
+    <!-- My JavaScript for Assignment 5 -->
+    <script src="fancifymytext.js"></script>
+  </head>
+
+  <body>
+    <h1>Fancify my Text</h1>
+    <p>Type something below, then use the controls to make the text louder, fancier, or more ridiculous.</p>
+
+    <fieldset>
+      <legend>Text</legend>
+      <textarea id="textInput" rows="4" cols="30" placeholder="Type your text here..."></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Fancify</legend>
+
+      <button onclick="makeTextBigger();">Bigger!</button>
+      <button onclick="addMooStyle();">Moo</button>
+
+      <br /><br />
+
+      <input
+        type="radio"
+        id="fancyStyle"
+        name="styleChoice"
+        onchange="changeTextStyle();" />
+      <label for="fancyStyle">FancyShmancy</label>
+
+      <br />
+
+      <input
+        type="radio"
+        id="boringStyle"
+        name="styleChoice"
+        onchange="changeTextStyle();" />
+      <label for="boringStyle">BoringBetty</label>
+    </fieldset>
+  </body>
+</html>
